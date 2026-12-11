@@ -1,0 +1,120 @@
+% Academic CV — Alberto Perego
+% Local version of the Overleaf project in "Yuan's Resume - Demo".
+% Compile from this folder:
+%   pdflatex alberto_perego_cv.tex
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgpagella}
+\usepackage[top=1.35cm, bottom=1.6cm, left=1.7cm, right=1.7cm]{geometry}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlist[itemize]{leftmargin=1.15em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+\newcommand{\cvsection}[2]{%
+  \vspace{13pt}%
+  \noindent
+  \begin{minipage}[t]{3.55cm}
+    \raggedright
+    {\scshape\bfseries\fontsize{11.5pt}{13.5pt}\selectfont #1}%
+  \end{minipage}%
+  \hfill
+  \begin{minipage}[t]{\dimexpr\textwidth-3.9cm\relax}
+    \hyphenpenalty=10000
+    \exhyphenpenalty=10000
+    #2%
+  \end{minipage}%
+  \par
+}
+
+\newcommand{\role}[4]{%
+  {\bfseries #1} \hfill #2\\
+  {\itshape #3} \hfill #4%
+}
+
+\begin{document}
+
+\noindent
+\begin{minipage}[b]{0.52\textwidth}
+  {\fontsize{26pt}{30pt}\selectfont\scshape Alberto Perego}
+\end{minipage}%
+\begin{minipage}[b]{0.48\textwidth}
+  \raggedleft
+  (+39) 348 40 95956\\[1pt]
+  \href{mailto:alberto.perego@phd.unibocconi.it}{alberto.perego@phd.unibocconi.it}\\[1pt]
+  \href{https://www.albertoperego.com/}{www.albertoperego.com}
+\end{minipage}
+
+\vspace{4pt}
+\noindent\textcolor{black}{\rule{\textwidth}{0.6pt}}
+
+\cvsection{Education}{%
+  \role{Universit\`a Bocconi}{Milan, Italy}%
+    {Ph.D.\ in Social and Political Science}{2024--2029 \textit{(expected)}}
+
+  \vspace{7pt}
+  \role{London School of Economics and Political Science}{London, UK}%
+    {MSc in Public Policy and Administration, Public Management stream}{2021--2022}
+  \begin{itemize}
+    \item Grade: Distinction
+    \item Dissertation title: ``Teleworking as a motivational Silver Bullet? An experimental study in the Municipality of Milan''
+  \end{itemize}
+}
+
+\cvsection{Publications\\(Peer Reviewed)}{%
+  \begin{itemize}
+    \item \textbf{Perego Alberto}, Paolo Belardinelli. 2024. Telework and public employees' attitudes postpandemic: experimental evidence from Italy.\\\textit{Review of Public Personnel Administration}.
+  \end{itemize}
+}
+
+\cvsection{Other publications}{%
+  \begin{itemize}
+    \item Global Labour Resilience Index 2025. \textit{Whiteshield Partners}.
+  \end{itemize}
+}
+
+\cvsection{Work in progress}{%
+  \begin{itemize}
+    \item Refer to my personal webpage for the updated list.
+  \end{itemize}
+}
+
+\cvsection{Work experience}{%
+  \role{Whiteshield Partners}{Dubai, UAE}%
+    {Policy Advisor}{August 2022 -- August 2024}
+}
+
+\cvsection{Awards and prizes}{%
+  \begin{itemize}
+    \item \textbf{Peter Self Prize} for the best MSc dissertation \hfill LSE, 2022
+  \end{itemize}
+}
+
+\cvsection{Conferences and seminars}{%
+  \begin{itemize}
+    \item IRSPM Conference 2025, Bologna, Italy
+    \item Azienda Pubblica Workshop 2025, Roma, Italy
+    \item London PhD Colloquium for Public Management 2026, King's College, UK
+    \item Bocconi Columbia Conference for Political Economy 2026, New York, USA
+    \item Unimi-Bocconi PhD Workshop 2026
+    \item Euroweps 2026, WZB Berlin, Germany
+  \end{itemize}
+}
+
+\cvsection{Academic services}{%
+  \begin{itemize}
+    \item \textbf{Reviewer for:} \textit{International Journal of Public Administration};\\
+    \textit{International Public Management Journal}
+    \item \textbf{Member of:} Graduate Student Advisory Board for the \textit{International Public Management Journal}
+  \end{itemize}
+}
+
+\end{document}
